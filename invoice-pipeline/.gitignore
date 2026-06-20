@@ -1,0 +1,7 @@
+﻿purchase_orders.db
+all_invoices.xlsx
+exceptions.csv
+__pycache__/
+*.pyc
+.env
+invoices/*.pdf

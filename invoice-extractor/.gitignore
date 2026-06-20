@@ -1,0 +1,6 @@
+﻿invoices.db
+invoices.xlsx
+__pycache__/
+*.pyc
+.env
+sample_invoice.pdf

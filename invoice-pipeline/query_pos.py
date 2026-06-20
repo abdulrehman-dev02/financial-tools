@@ -1,0 +1,17 @@
+﻿import sqlite3
+conn = sqlite3.connect("purchase_orders.db")
+cur = conn.cursor()
+cur.execute("SELECT po_id, vendor, max_amount, project, approver FROM purchase_orders ORDER BY po_id")
+rows = cur.fetchall()
+print("")
+print("=" * 80)
+print("   PURCHASE ORDERS DATABASE")
+print("=" * 80)
+print("")
+print("  " + "PO ID".ljust(15) + "VENDOR".ljust(25) + "MAX AMOUNT".ljust(12) + "PROJECT")
+print("  " + "-" * 76)
+for po, vendor, amt, proj, approver in rows:
+    print("  " + po.ljust(15) + vendor.ljust(25) + ("$" + str(amt)).ljust(12) + proj)
+print("")
+print("=" * 80)
+conn.close()
